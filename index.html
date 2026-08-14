@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hand Gesture RPS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>✋ Hand Gesture RPS</h1>
+        <p class="subtitle">
+            Rock 🪨 &nbsp; Paper ✋ &nbsp; Scissors ✌️
+        </p>
+
+        <div class="camera-box">
+
+            <video id="video" autoplay playsinline></video>
+
+            <canvas id="canvas"></canvas>
+
+            <div class="status">
+                🟢 Camera:
+                <span id="cameraStatus">Starting...</span>
+            </div>
+
+        </div>
+
+        <div class="gesture">
+
+            <small>DETECTED GESTURE</small>
+
+            <h2 id="gesture">
+                Waiting...
+            </h2>
+
+        </div>
+
+        <div id="countdown">
+            Ready?
+        </div>
+
+        <div class="buttons">
+
+            <button id="playBtn">
+                ▶ Play Round
+            </button>
+
+            <button id="autoBtn">
+                🤖 Auto: OFF
+            </button>
+
+            <button id="resetBtn">
+                ↻ Reset
+            </button>
+
+        </div>
+
+        <div id="result">
+            Show your hand to the camera
+        </div>
+
+        <div class="score">
+
+            <div>
+                👤 You
+                <strong id="playerScore">0</strong>
+            </div>
+
+            <div>
+                🤝 Draw
+                <strong id="drawScore">0</strong>
+            </div>
+
+            <div>
+                🤖 Computer
+                <strong id="computerScore">0</strong>
+            </div>
+
+        </div>
+
+        <footer>
+            Built with JavaScript + MediaPipe
+        </footer>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
